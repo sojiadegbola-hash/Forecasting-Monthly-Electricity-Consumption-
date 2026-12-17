@@ -1,0 +1,60 @@
+{
+  "XGBoost": {
+    "params": {
+      "n_estimators": 300,
+      "learning_rate": 0.17178416686218606,
+      "max_depth": 6,
+      "min_child_weight": 17.62342804194409,
+      "subsample": 0.7819389755494288,
+      "colsample_bytree": 0.4136815495199551,
+      "reg_lambda": 0.0013286748903784883,
+      "reg_alpha": 0.004806469382299794,
+      "gamma": 4.197045453282562
+    },
+    "cv_rmse": 31.52341529474557
+  },
+  "LightGBM": {
+    "params": {
+      "n_estimators": 1500,
+      "learning_rate": 0.10136538249972715,
+      "num_leaves": 20,
+      "min_child_samples": 34,
+      "subsample": 0.6763723153458593,
+      "colsample_bytree": 0.7261868284453696,
+      "reg_lambda": 1.3417072068870042
+    },
+    "cv_rmse": 27.0326204946483
+  },
+  "CatBoost": {
+    "params": {
+      "iterations": 1000,
+      "learning_rate": 0.16004016494233675,
+      "depth": 3,
+      "l2_leaf_reg": 1.2221634728708943
+    },
+    "cv_rmse": 30.278831721812008
+  },
+  "RandomForest": {
+    "params": {
+      "n_estimators": 800,
+      "max_depth": 16,
+      "min_samples_leaf": 10,
+      "max_features": 0.998322243215963
+    },
+    "cv_rmse": 38.127298578196125
+  },
+  "SVR": {
+    "params": {
+      "C": 611.2450247618145,
+      "epsilon": 0.41986926959755205,
+      "gamma": 0.00028368456857125386
+    },
+    "cv_rmse": 23.668700906342472
+  },
+  "Ridge": {
+    "params": {
+      "alpha": 6.7254931800587485
+    },
+    "cv_rmse": 25.821781492116905
+  }
+}

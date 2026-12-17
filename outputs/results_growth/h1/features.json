@@ -1,0 +1,104 @@
+{
+  "features": [
+    "y_lag1",
+    "y_lag2",
+    "y_lag3",
+    "y_lag12",
+    "y_roll3_mean",
+    "y_roll12_mean",
+    "y_yoy_growth",
+    "month_sin",
+    "month_cos",
+    "year_idx",
+    "disco_Abuja",
+    "disco_Benin",
+    "disco_Eko",
+    "disco_Enugu",
+    "disco_Ibadan",
+    "disco_Ikeja",
+    "disco_Jos",
+    "disco_Kaduna",
+    "disco_Kano",
+    "disco_Port Harcourt",
+    "disco_Yola",
+    "temp_mean_c",
+    "temp_max_c",
+    "temp_min_c",
+    "rel_humidity_pct",
+    "precip_mm_day",
+    "wind_speed_ms",
+    "solar_kwh_m2_day",
+    "cdd",
+    "national_offtake_gwh_lag1",
+    "grid_generation_gwh_lag1",
+    "grid_sent_out_gwh_lag1",
+    "available_capacity_mw_lag1",
+    "grid_collapses_lag1",
+    "registered_customers_lag1",
+    "metered_customers_lag1",
+    "metering_rate_lag1",
+    "cpi_lag1",
+    "exchange_rate_ngn_usd_lag1",
+    "covid",
+    "band_a_tariff",
+    "myto_review"
+  ],
+  "groups": {
+    "ar": [
+      "y_lag1",
+      "y_lag2",
+      "y_lag3",
+      "y_lag12",
+      "y_roll3_mean",
+      "y_roll12_mean",
+      "y_yoy_growth"
+    ],
+    "calendar": [
+      "month_sin",
+      "month_cos",
+      "year_idx"
+    ],
+    "disco": [
+      "disco_Abuja",
+      "disco_Benin",
+      "disco_Eko",
+      "disco_Enugu",
+      "disco_Ibadan",
+      "disco_Ikeja",
+      "disco_Jos",
+      "disco_Kaduna",
+      "disco_Kano",
+      "disco_Port Harcourt",
+      "disco_Yola"
+    ],
+    "weather": [
+      "temp_mean_c",
+      "temp_max_c",
+      "temp_min_c",
+      "rel_humidity_pct",
+      "precip_mm_day",
+      "wind_speed_ms",
+      "solar_kwh_m2_day",
+      "cdd"
+    ],
+    "supply": [
+      "national_offtake_gwh_lag1",
+      "grid_generation_gwh_lag1",
+      "grid_sent_out_gwh_lag1",
+      "available_capacity_mw_lag1",
+      "grid_collapses_lag1"
+    ],
+    "socio": [
+      "registered_customers_lag1",
+      "metered_customers_lag1",
+      "metering_rate_lag1",
+      "cpi_lag1",
+      "exchange_rate_ngn_usd_lag1"
+    ],
+    "policy": [
+      "covid",
+      "band_a_tariff",
+      "myto_review"
+    ]
+  }
+}

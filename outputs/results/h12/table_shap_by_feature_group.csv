@@ -1,0 +1,8 @@
+,mean_abs_shap_gwh,share_%
+Autoregressive (lags),91.74,63.8
+Socio-economic,26.568,18.5
+Weather,11.116,7.7
+Calendar,4.902,3.4
+DisCo identity,4.888,3.4
+Supply-side,4.263,3.0
+Policy,0.343,0.2

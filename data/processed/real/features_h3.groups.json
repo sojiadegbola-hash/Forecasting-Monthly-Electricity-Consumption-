@@ -1,0 +1,58 @@
+{
+  "ar": [
+    "y_lag3",
+    "y_lag4",
+    "y_lag5",
+    "y_lag12",
+    "y_roll3_mean",
+    "y_roll12_mean",
+    "y_yoy_growth"
+  ],
+  "calendar": [
+    "month_sin",
+    "month_cos",
+    "year_idx"
+  ],
+  "disco": [
+    "disco_Abuja",
+    "disco_Benin",
+    "disco_Eko",
+    "disco_Enugu",
+    "disco_Ibadan",
+    "disco_Ikeja",
+    "disco_Jos",
+    "disco_Kaduna",
+    "disco_Kano",
+    "disco_Port Harcourt",
+    "disco_Yola"
+  ],
+  "weather": [
+    "temp_mean_c",
+    "temp_max_c",
+    "temp_min_c",
+    "rel_humidity_pct",
+    "precip_mm_day",
+    "wind_speed_ms",
+    "solar_kwh_m2_day",
+    "cdd"
+  ],
+  "supply": [
+    "national_offtake_gwh_lag3",
+    "grid_generation_gwh_lag3",
+    "grid_sent_out_gwh_lag3",
+    "available_capacity_mw_lag3",
+    "grid_collapses_lag3"
+  ],
+  "socio": [
+    "registered_customers_lag3",
+    "metered_customers_lag3",
+    "metering_rate_lag3",
+    "cpi_lag3",
+    "exchange_rate_ngn_usd_lag3"
+  ],
+  "policy": [
+    "covid",
+    "band_a_tariff",
+    "myto_review"
+  ]
+}

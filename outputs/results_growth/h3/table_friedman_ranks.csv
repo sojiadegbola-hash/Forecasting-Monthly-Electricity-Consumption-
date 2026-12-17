@@ -1,0 +1,10 @@
+model,mean_rank,friedman_chi2,friedman_p
+SARIMA,1.2727,58.2061,0.0
+SVR,2.8182,58.2061,0.0
+Ridge,3.3636,58.2061,0.0
+Persistence,5.0,58.2061,0.0
+XGBoost,5.2727,58.2061,0.0
+RandomForest,5.8182,58.2061,0.0
+CatBoost,6.3636,58.2061,0.0
+Seasonal naive,6.3636,58.2061,0.0
+LightGBM,8.7273,58.2061,0.0

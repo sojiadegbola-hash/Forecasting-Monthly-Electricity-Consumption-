@@ -1,0 +1,16 @@
+month,order,effect_on_customer_tariff,source,myto_review
+2016-02,MYTO 2015 takes effect,tariff change,NERC 2018Q2 report,before sample
+2019-08,"2016-2018 Minor Review + Minimum Remittance Orders (NERC/GL/177A-180A, 19 Aug 2019)","remittance/backward review, no end-user price change",NERC 2019Q3 report,0
+2020-01,"December 2019 Minor Review (NERC/GL/194-195/2019), effective 1 Jan 2020",tariff change,NERC 2019Q4 & 2020 annual reports,1
+2020-04,Order NERC/198/2020: planned 1 Apr increase not applied,no change,NERC 2020Q1 report,0
+2020-09,"MYTO 2020 / service-based tariff, effective 1 Sep 2020",tariff increase,NERC 2020Q3 report; press,1
+2020-10,"NERC/209/2020 suspends MYTO 2020, 28 Sep-11 Oct (extended ~1 week)",temporary reversal,NERC 2020Q3 report; press,0 (see note)
+2020-11,"Revised service-reflective tariff, effective 1 Nov 2020",tariff change,DisCo notices (Ikeja Electric),1
+2021-01,December 2020 Minor Review (NERC/221-232/2020),suspended pending consultation,NERC 2020Q4 & 2021Q1 reports,0
+2022-07,"July 2022 Minor Review (NERC/320-332/2022), effective 1 Jul 2022",tariff change,NERC 2022Q3 & 2022 annual reports,1
+2022-12,"December 2022 Minor Review (NERC/334-344/2022), effective 1 Dec 2022",tariff change,NERC 2022 annual report,1
+2024-01,"MYTO 2024, effective 1 Jan 2024",end-user tariffs stay frozen at Dec 2022 rates,NERC 2024Q1 report,0
+2024-04,April 2024 Supplementary Order: Band A to N225/kWh; monthly reviews begin,tariff increase (Band A),NERC 2024Q2 report; press,1
+2024-05,May 2024 Supplementary Order: Band A to N206.80/kWh,tariff cut (Band A),NERC 2024Q2 report; press,1
+2024-07,July 2024 Supplementary Order: Band A to N209.50/kWh,tariff increase (Band A),NERC 2024Q3 report; DisCo notices,1
+2024-08 to 2026-06,Monthly Supplementary Orders,Band A held at N209.50 through at least May 2025; check later months,NERC quarterly/annual reports; nerc.gov.ng orders,0 unless the Band A rate in Table 2 changes

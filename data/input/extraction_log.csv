@@ -1,0 +1,43 @@
+file,report,energy_rows,customer_rows,national_rows,warnings
+2017Q4_UPDATED_FINAL_.pdf,2017Q4,0,11,0,
+2017_NERC_Annual_Report__Accounts_Final_Edit-converted-compressed-edited.pdf,2017 annual,0,0,24,damaged PDF repaired; DisCo energy published by quarter only (no monthly table)
+2018Q1_UPDATED_FINAL_.pdf,2018Q1,0,11,0,DisCo energy published by quarter only (no monthly table)
+2018_NERC_Annual_Report__Accounts_Final_Edit.pdf,2018 annual,0,0,36,DisCo energy published by quarter only (no monthly table)
+2019Q2_FINAL.pdf,2019Q2,66,11,0,
+2019Q3_FINAL.pdf,2019Q3,99,11,0,
+2019Q4_Final_Online_.pdf,2019Q4,132,11,0,
+2021_Q3_REPORT.pdf,2021Q3,99,11,0,
+2022_Annual_Report.pdf,2022 annual,0,0,144,
+2022_Q3_Report.pdf,2022Q3,66,11,0,
+2022_Q4_Report_Updated_310723.pdf,2022Q4,66,11,0,
+2023_Q4_Report_Final-1.pdf,2023Q4,66,11,0,
+2024-Annual-Report-1.pdf,2024 annual,0,0,168,
+2024_Q1-Report_final.pdf,2024Q1,66,11,0,
+2024_Q3-Report.pdf,2024Q3,66,11,0,
+2024_Q4-Report.pdf,2024Q4,66,11,0,
+2025-Annual-Report_Pub_1.pdf,2025 annual,0,0,180,
+2025_Q1_Report.pdf,2025Q1,66,11,0,
+2025_Q2-Report.pdf,2025Q2,66,11,0,
+2025_Q3-Report.pdf,2025Q3,66,11,0,
+2025_Q4-Report.pdf,2025Q4,66,11,0,
+2026_Q1-Report_1.pdf,2026Q1,66,11,0,
+2026_Q2_Report.pdf,2026Q2,66,11,0,
+2NERC_2019Q1_Report_REV.pdf,2019Q1,66,11,0,p65: 11 rows not matched
+Annual_Report_2020_Final_edit.pdf,2020 annual,0,0,0,
+NERCSecondQuarterReport2023.pdf,2023Q2,66,11,0,
+NERCThirdQuarter2023Report.pdf,2023Q3,66,11,0,
+NERC_2017_Annual_Report_and_Audited_Financial_Statement.pdf,2017 annual,0,0,0,
+NERC_2018Q4_Report.pdf,2018Q4,132,11,0,damaged PDF repaired; 1 rows with billed > received (check columns)
+NERC_2018_Annual_Report_and_Audited_Financial_Statement.pdf,2018 annual,0,0,0,
+NERC_2024_Q2_Report_1.pdf,2024Q2,66,11,0,
+NERC_Audited_Financial_Statement_December_2015.pdf,0 annual,0,0,0,
+NERC_QUARTERLY_REPORT_Q1_2021.pdf,2021Q1,66,11,0,
+NERC_QUARTERLY_REPORT__Q2_2021.pdf,2021Q2,66,11,0,
+NERC_Quarterly_Report_Q3_2020.pdf,2020Q3,99,11,0,
+NERC_Quarterly_Report_Q4_2020.pdf,2020Q4,132,11,0,
+NERC_Second_Quarter_2022_Report_070223.pdf,2022Q2,66,11,0,
+NERC_Second_Quarter_Report_2018.pdf,2018Q2,0,11,0,p62: table rows not parsed
+NERC_Second_Quarter_Report_2020.pdf,2020Q2,66,11,0,
+NERC_Third_Quarter_Report_2018.pdf,2018Q3,99,11,0,1 rows with billed > received (check columns)
+Quarterly_Reports_2020Q1_FINAL.pdf,2020Q1,66,9,0,damaged PDF repaired
+nerc-quarterly-report-q3-2017.pdf,2017Q3,0,11,0,

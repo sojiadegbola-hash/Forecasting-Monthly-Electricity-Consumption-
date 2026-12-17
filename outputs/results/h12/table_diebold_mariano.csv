@@ -1,0 +1,8 @@
+comparison,DM_stat,p_value,discos_xgb_sig_better,discos_xgb_sig_worse
+XGBoost vs Seasonal naive,-2.0122,0.0603,0,0
+XGBoost vs SARIMA,-1.1557,0.2638,0,0
+XGBoost vs LightGBM,1.2427,0.2309,0,0
+XGBoost vs CatBoost,0.2695,0.7908,0,0
+XGBoost vs RandomForest,-3.5082,0.0027,0,0
+XGBoost vs SVR,0.6929,0.4977,0,0
+XGBoost vs Ridge,0.0272,0.9786,2,0

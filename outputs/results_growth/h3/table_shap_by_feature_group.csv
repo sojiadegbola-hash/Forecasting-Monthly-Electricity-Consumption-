@@ -1,0 +1,8 @@
+,mean_abs_shap_pct_growth,share_%
+Autoregressive (lags),19.9788,50.7
+Socio-economic,7.5357,19.1
+Weather,6.144,15.6
+Supply-side,3.4485,8.8
+Calendar,1.111,2.8
+DisCo identity,0.5783,1.5
+Policy,0.5742,1.5
