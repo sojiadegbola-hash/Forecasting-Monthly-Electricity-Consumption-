@@ -1,0 +1,16 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.4
+xgboost>=2.0
+lightgbm>=4.3
+statsmodels>=0.14
+optuna>=3.6
+shap>=0.45
+scikit-posthocs>=0.9
+matplotlib>=3.8
+requests>=2.31
+pdfplumber>=0.11
+pypdf>=4.0
+# optional (needs a ready-made build for your Python version; Python 3.12 recommended):
+# catboost>=1.2
