@@ -78,3 +78,9 @@ and the other models impute inside their pipelines using training data only.
 Chen & Guestrin (2016) XGBoost; Lundberg & Lee (2017) SHAP; Akiba et al. (2019) Optuna; Pedregosa et al. (2011)
 scikit-learn; Seabold & Perktold (2010) statsmodels; Diebold & Mariano (1995); Harvey, Leybourne & Newbold (1997);
 Demšar (2006) for Friedman/Nemenyi; NASA POWER Project (data, with access date).
+
+
+## Licences and credits
+• Data: CC BY 4.0.
+• Code: MIT.
+• In the README, credit NERC, NBS, CBN and NASA POWER as the original sources; NASA POWER asks to be acknowledged.
